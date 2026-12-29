@@ -134,5 +134,5 @@ This Stage 1 release (`v2.0.1-biquadratic-zero-axiom`, Zenodo DOI [`10.5281/zeno
 - **Volume 0 (Umbrella Monograph, Lean 4 + Mathlib):** [`MosesDSI/primitive-reflexivity-lean4`](https://github.com/MosesDSI/primitive-reflexivity-lean4)
 - **Volume 1 (Concrete 2D/4D Zero-Axiom Baseline — *this repo*):** `MosesDSI/ordered-rational-pairs-lean4` (DOI [`10.5281/zenodo.25766605`](https://doi.org/10.5281/zenodo.25766605))
 - **Volume 2 (Universal $k$-Generator Tower & 8-Gate Hardened Audit):** [`MosesDSI/multiquadratic-tower-lean4`](https://github.com/MosesDSI/multiquadratic-tower-lean4) (DOI [`10.5281/zenodo.25770167`](https://doi.org/10.5281/zenodo.25770167))
-- **Volume 3 (Continuum Obstructions vs. Discrete Resolution — `LPO`/`LLPO`/`WLPO` vs. Measurement Gap & Norm-1 Pell Contraction):** [`MosesDSI/continuum-obstruction-lean4`](https://github.com/MosesDSI/continuum-obstruction-lean4)
+- **Volume 3 (Continuum Obstructions vs. Discrete Resolution — `LPO`/`LLPO`/`WLPO` vs. Measurement Gap & Norm-1 Pell Contraction):** [`MosesDSI/continuum-obstruction-lean4`](https://github.com/MosesDSI/continuum-obstruction-lean4) (DOI [`10.5281/zenodo.25772118`](https://doi.org/10.5281/zenodo.25772118))
 - License: [MIT](LICENSE)
