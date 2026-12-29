@@ -1,6 +1,7 @@
 # Ordered Rational Pairs & Biquadratic Fields in Zero-Axiom Lean 4
 
 [![6-Gate Zero-Axiom Audit](https://github.com/MosesDSI/ordered-rational-pairs-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/MosesDSI/ordered-rational-pairs-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25766605.svg)](https://doi.org/10.5281/zenodo.25766605)
 
 **Self-contained, zero-Mathlib, zero-axiom Lean 4 (`v4.33.1`) formalization** of parametric ordered quadratic fields $\mathbb{Q}(\sqrt{d})$ (`QPair`) and 4-component biquadratic ordered fields $\mathbb{Q}(\sqrt{d_1}, \sqrt{d_2})$ (`QQuad`), built strictly from finite additive `Nat` arithmetic—with **zero `propext`**, **zero `Classical.choice`**, **zero `Quot.sound`**, **zero `sorry`**, **zero `ℝ`**, and **zero truncating `Nat` subtraction, division, or modulo (`NatOps`)**.
 

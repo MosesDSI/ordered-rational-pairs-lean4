@@ -2,6 +2,7 @@
 
 **Author:** Jonathon Pearson  
 **Package:** `./VerifyOrderedRationalPairs` (standalone repo root: `MosesDSI/ordered-rational-pairs-lean4`)  
+**Zenodo DOI:** [`10.5281/zenodo.25766605`](https://doi.org/10.5281/zenodo.25766605) (concept DOI: [`10.5281/zenodo.25766604`](https://doi.org/10.5281/zenodo.25766604), archived `2026-12-29T19:11:54Z`)  
 **Toolchain:** Lean 4 `v4.33.1` (standalone, zero Mathlib, zero external dependencies)  
 **Verification Timestamps:** Clean-room build `2026-12-29T17:32:52Z`, 6-gate audit completed `2026-12-29T17:41:57Z`  
 **Kernel Footprint:** `978` constants across `6` modules · **`0` axioms (`[]`)** · **`0` `Nat` sub/div/mod (`NatOps`)** · **`0` lexical hits**

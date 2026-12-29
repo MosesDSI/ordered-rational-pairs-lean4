@@ -1,5 +1,5 @@
 ﻿# SHA-256 Integrity & Timestamp Manifest — ordered-rational-pairs-lean4 (VerifyOrderedRationalPairs)
-# Generated UTC: 2026-12-29T18:44:36Z
+# Generated UTC: 2026-12-29T19:20:23Z
 # File Count: 30 (excludes transient .lake/, .git/, lake-manifest.json)
 # Format: <sha256_hex>  <bytes>  <mtime_utc>  <relative_path>
 
@@ -8,7 +8,7 @@ d6aa92f32e5ef4d2f3d668f8c9ebd019e74a825bac544055e00decd8f1e79b46        171  202
 e64a01e08f3170ff02ec34ca43e14a0fbacdacbb4ef6d1adc63d571c02fb7929         45  2026-12-29T18:32:20Z  .gitignore
 951387d53f4e7578d6a0e49aa04d4828fd2cab833e96b685560a389054c897dd        360  2026-12-29T16:49:01Z  AuditControl.lean
 650dc43e5f7b30c78befcabc76ddb758293231d02f063555731f63331f95d6ba       1470  2026-12-29T17:27:58Z  AuditOrderedPairs.lean
-8e4232ddb7aaf8a5d5456b1b74094093f0246e19b5953bbe285f0deb3a10fe6c       1351  2026-12-29T18:34:10Z  CITATION.cff
+fba6566eaf30f58e9f35dc717dabe43ef0b18473b0182985774473d303806849       1620  2026-12-29T19:19:53Z  CITATION.cff
 b7cc7650988833ddc7c7a6b5f68073de1b1610f457c995046ca235b3a07ed7cf        409  2026-12-29T17:27:58Z  lakefile.toml
 3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71         25  2026-12-29T16:49:00Z  lean-toolchain
 13c7453099ef848fb616f3b5680beeae2d0bd3c6433343d68243fdf236c1202c       1084  2026-12-29T18:32:20Z  LICENSE
@@ -25,8 +25,8 @@ c56dca29d773e0565ef2ac9ce3b20dcf0b58123aef15c2907597ffaa51960fe5        464  202
 8bdb89d426dead51b73cfbe8d9a3f83747a201c9d8d875b7f851b05a508f9ddb        185  2026-12-29T18:38:39Z  out/04_kernel_control.txt
 d5ab309bc9bb60e2cabe362d3baaa1cb003b6de742ab3b743c440751bc9fea85        880  2026-12-29T18:38:41Z  out/05_lexical.txt
 06a09d0d2fced552e5574e91a40cfd3f68a0f2c9c6a97a842200562447c0d673       1152  2026-12-29T18:42:41Z  out/06_natops.txt
-ea1ec3dc9588b973d49e73fc8cbd8b830f60b7eb1069b1b3b200dc85b3365127      14732  2026-12-29T18:43:27Z  README.md
-c3ee30e4dca5e9f85fd1a382b563404419ccc5f51ebb37e44f3e201c83858863      13370  2026-12-29T18:32:53Z  TECHNICAL_NOTE.md
+3056004ae92a26517dea892ec2e02c6410024baad915a5f9dd0a54417bee9d8c      14840  2026-12-29T19:19:52Z  README.md
+102b5575a194e566bd6e18bdc8e6ebda18f204811484d602b6deabde9f64700d      13574  2026-12-29T19:19:53Z  TECHNICAL_NOTE.md
 fa92e7714b97dc042306a7797984f3cfbb133cb2db0f4e3f365bd229f9d48b63        988  2026-12-07T01:09:32Z  tools/hygiene_selftest_fixture.lean.txt
 d86fac7d6d9a3cc737d4b481d031821a549c6fa2103be7333e42942f1de6eba5       6310  2026-12-07T01:09:32Z  tools/zero_axiom_hygiene.py
 aac29cfbd3e424b9d3123dac2051cd0151d4158d64fc842404b6d55ac6c136bb       5800  2026-12-07T01:09:32Z  tools/zero_axiom_natops.py

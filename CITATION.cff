@@ -7,6 +7,14 @@ authors:
     given-names: "Jonathon"
     alias: "MosesDSI"
 repository-code: "https://github.com/MosesDSI/ordered-rational-pairs-lean4"
+doi: "10.5281/zenodo.25766605"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25766605"
+    description: "Zenodo version DOI (v2.0.1-biquadratic-zero-axiom)"
+  - type: doi
+    value: "10.5281/zenodo.25766604"
+    description: "Zenodo concept DOI (all versions)"
 license: MIT
 version: "2.0.0"
 date-released: "2026-12-29"
