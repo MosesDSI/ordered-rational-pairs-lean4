@@ -1,0 +1,9 @@
+﻿=== lake env lean AuditOrderedPairs.lean
+OrderedRationalPairs.Core: 273 constants, with axioms: 0
+OrderedRationalPairs.QRat: 150 constants, with axioms: 0
+OrderedRationalPairs.QPair: 160 constants, with axioms: 0
+OrderedRationalPairs.Obstruction: 91 constants, with axioms: 0
+OrderedRationalPairs.QQuad: 277 constants, with axioms: 0
+OrderedRationalPairs.BiquadraticObstruction: 27 constants, with axioms: 0
+TOTAL: 978 constants, with axioms: 0
+exit 0

@@ -1,0 +1,17 @@
+name = "VerifyOrderedRationalPairs"
+defaultTargets = ["OrderedRationalPairs"]
+
+[[lean_lib]]
+name = "OrderedRationalPairs"
+roots = [
+  "OrderedRationalPairs.Core",
+  "OrderedRationalPairs.QRat",
+  "OrderedRationalPairs.QPair",
+  "OrderedRationalPairs.Obstruction",
+  "OrderedRationalPairs.QQuad",
+  "OrderedRationalPairs.BiquadraticObstruction"
+]
+
+[[lean_lib]]
+name = "NatOpsControl"
+roots = ["NatOpsControl"]

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "Ordered Rational Pairs and Biquadratic Fields in Zero-Axiom Lean 4"
+message: "If you reference this Lean 4 formalization or its zero-axiom verification bundle, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Pearson"
+    given-names: "Jonathon"
+    alias: "MosesDSI"
+repository-code: "https://github.com/MosesDSI/ordered-rational-pairs-lean4"
+license: MIT
+version: "2.0.0"
+date-released: "2026-12-29"
+keywords:
+  - lean4
+  - zero-axiom
+  - constructive-mathematics
+  - ordered-fields
+  - quadratic-fields
+  - biquadratic-fields
+  - order-retraction-obstruction
+  - decidable-order
+abstract: >-
+  A self-contained, zero-Mathlib, zero-axiom Lean 4 (v4.33.1) formalization of
+  parametric ordered quadratic fields Q(sqrt(d)) and 4-component biquadratic
+  ordered fields Q(sqrt(d1), sqrt(d2)), built strictly from finite additive Nat
+  arithmetic with zero propext, zero Classical.choice, zero Quot.sound, zero
+  sorry, and zero Nat sub/div/mod (978 constants across 6 modules). Establishes
+  constructive rational density via exact bisection, exact Boolean order
+  decidability (N4) for Q(sqrt(30), sqrt(33)), V4 Galois sign-flip automorphisms,
+  explicit Cantor countability injections, and 4D-to-2D and 4D-to-1D
+  order-retraction obstructions paired with load-bearing negative controls.

@@ -1,0 +1,39 @@
+name: Zero-Axiom 6-Gate Clean-Room Audit
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ "v*" ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install elan and pinned Lean toolchain (v4.33.1)
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain "$(cat lean-toolchain)"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Run 6-gate clean-room audit (0 axioms, 0 NatOps, 0 lexical hits)
+        run: |
+          chmod +x ./verify_all.sh
+          ./verify_all.sh ./tools
+
+      - name: Upload raw audit logs
+        uses: actions/upload-artifact@v4
+        with:
+          name: clean-room-audit-logs
+          path: |
+            out/01_build.txt
+            out/02_diagnostics.txt
+            out/03_kernel_audit.txt
+            out/04_kernel_control.txt
+            out/05_lexical.txt
+            out/06_natops.txt
+            VERIFICATION_RECORD.txt
+            MANIFEST_SHA256.txt

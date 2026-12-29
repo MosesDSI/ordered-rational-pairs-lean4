@@ -1,0 +1,5 @@
+﻿=== lake env lean AuditControl.lean
+control Classical.em: #[propext, Classical.choice, Quot.sound]
+control funext: #[Quot.sound]
+control Nat.add_right_cancel: #[propext]
+exit 0

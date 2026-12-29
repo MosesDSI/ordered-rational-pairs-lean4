@@ -1,0 +1,15 @@
+﻿=== zero_axiom_hygiene.py --selftest
+selftest: PASS (14 hits, 14 expected)
+exit 0
+=== zero_axiom_hygiene.py on OrderedRationalPairs (6 modules) + audit files
+== OrderedRationalPairs\Core.lean: FORBIDDEN=0 MACRO=0 REVIEW=0
+== OrderedRationalPairs\QRat.lean: FORBIDDEN=0 MACRO=0 REVIEW=0
+== OrderedRationalPairs\QPair.lean: FORBIDDEN=0 MACRO=0 REVIEW=0
+== OrderedRationalPairs\Obstruction.lean: FORBIDDEN=0 MACRO=0 REVIEW=0
+== OrderedRationalPairs\QQuad.lean: FORBIDDEN=0 MACRO=0 REVIEW=0
+== OrderedRationalPairs\BiquadraticObstruction.lean: FORBIDDEN=0 MACRO=0 REVIEW=0
+== AuditOrderedPairs.lean: FORBIDDEN=0 MACRO=0 REVIEW=0
+== AuditControl.lean: FORBIDDEN=2 MACRO=0 REVIEW=0
+   FORBIDDEN L6    [Classical] for n in [`Classical.em, `funext, `Nat.add_right_cancel] do
+   FORBIDDEN L6    [funext] for n in [`Classical.em, `funext, `Nat.add_right_cancel] do
+exit 1

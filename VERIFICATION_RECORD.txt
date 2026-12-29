@@ -1,0 +1,125 @@
+VERIFICATION RECORD — VerifyOrderedRationalPairs (2D QPair & 4D Biquadratic QQuad / N4)
+================================================================================
+Audit Build UTC : 2026-12-29T18:33:52Z (local 2026-12-29T12:33:52-06:00)
+Gates Done UTC  : 2026-12-29T18:42:41Z (local 2026-12-29T12:42:41-06:00)
+Standard: PrimitiveReflexivity/AGENTS.md, "Zero-Axiom Lean 4 Verification & Hygiene Standard"
+(scanners bundled read-only in ./tools; verified end-to-end via ./verify_all.ps1).
+
+Files (isolated standalone package ./VerifyOrderedRationalPairs):
+  OrderedRationalPairs/Core.lean                   Pure Nat algebra, additive order (NatLe/NatLt), pow2,
+                                                   strong induction, splitDiff, signed difference pairs (DZ)
+  OrderedRationalPairs/QRat.lean                   Exact unreduced rationals DZ x (denPred + 1), zero Quot,
+                                                   zero gcd/div, ordered-field laws, midpoint density, Archimedean
+  OrderedRationalPairs/QPair.lean                  Parametric 2D ordered field Q(sqrt(d)) as rational pairs for any
+                                                   NoRatSqrt d, polynomial norm dominance Pos (U^2 V^2 - A^2 B^2),
+                                                   exact rational bisection density qp_dense
+  OrderedRationalPairs/Obstruction.lean            Abstract setoid retraction obstruction, parametric 2D->1D
+                                                   incommensurability_blocks_retraction, explicit countable injection
+                                                   encodeQPair_injective / countable_injection_into_QRat,
+                                                   zero-axiom NoRatSqrt proofs for d = 2, 3, 30, 33, 110,
+                                                   and load-bearing negative controls (density_needed,
+                                                   retract_needed, mono_needed)
+  OrderedRationalPairs/QQuad.lean                  Parametric 4D biquadratic ordered field Q(sqrt(d1), sqrt(d2))
+                                                   for any IndepPair d1 d2, full field laws, norm2/inv, total order
+                                                   Pos, exact Bool N4 decision procedure (posBool/ltBool + soundness),
+                                                   constructive density over Q(sqrt(d1)), Q(sqrt(d2)), and Q,
+                                                   and zero-axiom V4 Galois automorphisms (sigma, tau, Phantom Middle pi)
+  OrderedRationalPairs/BiquadraticObstruction.lean Parametric 4D->2D (left/right) and 4D->1D retraction obstructions,
+                                                   explicit 4D countability witnesses (encodeQQuad_injective,
+                                                   countable_injection_4D_into_QRat / _into_QPair), zero-axiom
+                                                   IndepPair instances (30, 33) and (2, 3), N4 decidability for
+                                                   Q(sqrt(30), sqrt(33)), sqrt(30) < sqrt(33), s12^2 = 990,
+                                                   and 4D->2D load-bearing negative controls
+
+Package: isolated standalone bare-Lean 4 package (0 Mathlib, set_option genInjectivity false on every structure).
+Toolchain: leanprover/lean4:v4.33.1 (Lake 5.0.0-src+819816b).
+Build artifacts land strictly in VerifyOrderedRationalPairs/.lake.
+
+Raw, unfiltered output of every step is in out/:
+  01_build.txt          fresh `lake build -v` (no .lake or lake-manifest.json existed beforehand)
+  02_diagnostics.txt    `lake env lean FILE` on each of the six modules: every diagnostic emitted
+  03_kernel_audit.txt   AuditOrderedPairs.lean: collectAxioms on every constant of each module
+  04_kernel_control.txt AuditControl.lean: positive control for the same collectAxioms call
+  05_lexical.txt        zero_axiom_hygiene.py --selftest, then the six modules + audit files
+  06_natops.txt         zero_axiom_natops.py: NatOpsControl positive control, then each module (no --allow)
+
+RESULTS
+-------
+Build      exit 0; 8/8 jobs; 0 errors, 0 warnings (02_diagnostics: exit 0 and 0 diagnostics on all 6 files).
+
+Kernel     978 constants, 0 with axioms:
+             OrderedRationalPairs.Core                   273 constants, with axioms: 0
+             OrderedRationalPairs.QRat                   150 constants, with axioms: 0
+             OrderedRationalPairs.QPair                  160 constants, with axioms: 0
+             OrderedRationalPairs.Obstruction             91 constants, with axioms: 0
+             OrderedRationalPairs.QQuad                  277 constants, with axioms: 0
+             OrderedRationalPairs.BiquadraticObstruction  27 constants, with axioms: 0
+           Positive control (AuditControl.lean):
+             Classical.em         -> #[propext, Classical.choice, Quot.sound]
+             funext               -> #[Quot.sound]
+             Nat.add_right_cancel -> #[propext]
+           The kernel audit detects axioms.
+
+Lexical    selftest PASS (14 hits, 14 expected). Scanner exit 1 from AuditControl.lean only.
+             OrderedRationalPairs/Core.lean:                   FORBIDDEN=0 MACRO=0 REVIEW=0
+             OrderedRationalPairs/QRat.lean:                   FORBIDDEN=0 MACRO=0 REVIEW=0
+             OrderedRationalPairs/QPair.lean:                  FORBIDDEN=0 MACRO=0 REVIEW=0
+             OrderedRationalPairs/Obstruction.lean:            FORBIDDEN=0 MACRO=0 REVIEW=0
+             OrderedRationalPairs/QQuad.lean:                  FORBIDDEN=0 MACRO=0 REVIEW=0
+             OrderedRationalPairs/BiquadraticObstruction.lean: FORBIDDEN=0 MACRO=0 REVIEW=0
+             AuditOrderedPairs.lean:                           FORBIDDEN=0 MACRO=0 REVIEW=0
+             AuditControl.lean:                                FORBIDDEN=2 MACRO=0 REVIEW=0
+
+Natops     Positive control (NatOpsControl, no --allow):
+             1 declaration scanned, 0 allowed, 1 unallowed Nat sub/div/mod
+             (HIT NatOpsControl.sampleNatSub Nat-operator HSub.hSub; exit 1).
+           Target modules (no --allow):
+             OrderedRationalPairs.Core:                   273 declarations scanned, 0 allowed, 0 unallowed (exit 0)
+             OrderedRationalPairs.QRat:                   150 declarations scanned, 0 allowed, 0 unallowed (exit 0)
+             OrderedRationalPairs.QPair:                  160 declarations scanned, 0 allowed, 0 unallowed (exit 0)
+             OrderedRationalPairs.Obstruction:             91 declarations scanned, 0 allowed, 0 unallowed (exit 0)
+             OrderedRationalPairs.QQuad:                  277 declarations scanned, 0 allowed, 0 unallowed (exit 0)
+             OrderedRationalPairs.BiquadraticObstruction:  27 declarations scanned, 0 allowed, 0 unallowed (exit 0)
+             TOTAL:                                       978 declarations scanned, 0 allowed, 0 unallowed.
+
+HAND REVIEW
+-----------
+All six target modules and AuditOrderedPairs.lean:
+  0 FORBIDDEN, 0 MACRO, 0 REVIEW, 0 NatOps hits (no exceptions or --allow lists used).
+AuditControl.lean FORBIDDEN L6 [Classical], [funext]:
+  quoted constant names (`Classical.em, `funext) passed to collectAxioms in the positive control;
+  not uses. OK.
+
+KEY VERIFIED THEOREMS
+---------------------
+- 2D Ordered Field of Rational Pairs (QPair, any NoRatSqrt d):
+    QPair.add/mul/inv field laws, QPair.s_mul_s, QPair.norm_eq_zero_iff, QPair.mul_inv_cancel,
+    QPair.dominance_mul_lt, QPair.pos_trichotomy, QPair.pos_add, QPair.mul_pos, QPair.qp_dense,
+    encodeQPair_injective, countable_injection_into_QRat, incommensurability_blocks_retraction,
+    noRatSqrt_2 / _3 / _30 / _33 / _110, no_order_retraction_Qsqrt2 / _3 / _30 / _33 / _110,
+    and negative controls density_needed, retract_needed, mono_needed.
+- 4D Biquadratic Ordered Field (QQuad, any IndepPair d1 d2) & Exact N4 Decidability:
+    noQPairSqrt_of_indep, QQuad.add/mul/inv field laws, QQuad.s1_mul_s1, QQuad.s2_mul_s2,
+    QQuad.s1_mul_s2, QQuad.s12_mul_s12, QQuad.norm2_eq_zero_iff, QQuad.mul_inv_cancel,
+    QQuad.pos_trichotomy, QQuad.pos_add, QQuad.mul_pos, QQuad.trichotomy, QQuad.lt_trans,
+    QQuad.posBool_true_iff, QQuad.ltBool_true_iff, QQuad.ltBool_false_iff (exact N4 order decidability),
+    QQuad.qq_dense_qpair1 / _qpair2 / _qrat, QQuad.sigma/tau/pi V4 automorphisms (pi flips s1, s2; fixes s12).
+- 4D -> 2D & 4D -> 1D Non-Collapsibility + (30, 33) & (2, 3) Instances:
+    no_order_retraction_4D_to_2D_left, no_order_retraction_4D_to_2D_right, no_order_retraction_4D_to_1D,
+    encodeQQuad_injective, countable_injection_4D_into_QRat, countable_injection_4D_into_QPair,
+    noRatSqrt_6, noRatSqrt_990, indepPair_2_3, indepPair_30_33,
+    n4_decidable_lt_30_33, n4_decidable_le_30_33, sqrt30_lt_sqrt33, s12_sq_990,
+    no_order_retraction_Qsqrt30_33_to_Qsqrt30 / _to_Qsqrt33 / _to_Q,
+    no_order_retraction_Qsqrt2_3_to_Qsqrt2 / _to_Qsqrt3 / _to_Q,
+    and 4D->2D negative controls quad_retract_needed, quad_mono_needed.
+
+VERDICT
+-------
+OrderedRationalPairs.Core                   zero-axiom VERIFIED (all 6 gates clean, 0 exceptions)
+OrderedRationalPairs.QRat                   zero-axiom VERIFIED (all 6 gates clean, 0 exceptions)
+OrderedRationalPairs.QPair                  zero-axiom VERIFIED (all 6 gates clean, 0 exceptions)
+OrderedRationalPairs.Obstruction            zero-axiom VERIFIED (all 6 gates clean, 0 exceptions)
+OrderedRationalPairs.QQuad                  zero-axiom VERIFIED (all 6 gates clean, 0 exceptions)
+OrderedRationalPairs.BiquadraticObstruction zero-axiom VERIFIED (all 6 gates clean, 0 exceptions)
+
+Re-run: from the repository root, run `./verify_all.sh` (Linux/macOS) or `.\verify_all.ps1` (Windows).

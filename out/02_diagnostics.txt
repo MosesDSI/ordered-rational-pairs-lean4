@@ -1,0 +1,12 @@
+﻿=== lake env lean OrderedRationalPairs\Core.lean
+exit 0
+=== lake env lean OrderedRationalPairs\QRat.lean
+exit 0
+=== lake env lean OrderedRationalPairs\QPair.lean
+exit 0
+=== lake env lean OrderedRationalPairs\Obstruction.lean
+exit 0
+=== lake env lean OrderedRationalPairs\QQuad.lean
+exit 0
+=== lake env lean OrderedRationalPairs\BiquadraticObstruction.lean
+exit 0

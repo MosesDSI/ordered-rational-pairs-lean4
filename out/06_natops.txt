@@ -1,0 +1,22 @@
+﻿=== positive control: NatOpsControl (must flag sampleNatSub)
+== NatOpsControl: 1 declarations scanned, 0 allowed, 1 unallowed Nat sub/div/mod
+   HIT      NatOpsControl.sampleNatSub Nat-operator HSub.hSub
+exit 1
+=== OrderedRationalPairs.Core, no --allow
+== OrderedRationalPairs.Core: 273 declarations scanned, 0 allowed, 0 unallowed Nat sub/div/mod
+exit 0
+=== OrderedRationalPairs.QRat, no --allow
+== OrderedRationalPairs.QRat: 150 declarations scanned, 0 allowed, 0 unallowed Nat sub/div/mod
+exit 0
+=== OrderedRationalPairs.QPair, no --allow
+== OrderedRationalPairs.QPair: 160 declarations scanned, 0 allowed, 0 unallowed Nat sub/div/mod
+exit 0
+=== OrderedRationalPairs.Obstruction, no --allow
+== OrderedRationalPairs.Obstruction: 91 declarations scanned, 0 allowed, 0 unallowed Nat sub/div/mod
+exit 0
+=== OrderedRationalPairs.QQuad, no --allow
+== OrderedRationalPairs.QQuad: 277 declarations scanned, 0 allowed, 0 unallowed Nat sub/div/mod
+exit 0
+=== OrderedRationalPairs.BiquadraticObstruction, no --allow
+== OrderedRationalPairs.BiquadraticObstruction: 27 declarations scanned, 0 allowed, 0 unallowed Nat sub/div/mod
+exit 0

@@ -1,0 +1,35 @@
+﻿# SHA-256 Integrity & Timestamp Manifest — ordered-rational-pairs-lean4 (VerifyOrderedRationalPairs)
+# Generated UTC: 2026-12-29T18:44:36Z
+# File Count: 30 (excludes transient .lake/, .git/, lake-manifest.json)
+# Format: <sha256_hex>  <bytes>  <mtime_utc>  <relative_path>
+
+d6aa92f32e5ef4d2f3d668f8c9ebd019e74a825bac544055e00decd8f1e79b46        171  2026-12-29T18:44:09Z  .gitattributes
+01aea48206d135db6f5b0fc4f92cfa60afc081e5a97e5e866c6c7c27d2346e07       1121  2026-12-29T18:33:18Z  .github/workflows/verify.yml
+e64a01e08f3170ff02ec34ca43e14a0fbacdacbb4ef6d1adc63d571c02fb7929         45  2026-12-29T18:32:20Z  .gitignore
+951387d53f4e7578d6a0e49aa04d4828fd2cab833e96b685560a389054c897dd        360  2026-12-29T16:49:01Z  AuditControl.lean
+650dc43e5f7b30c78befcabc76ddb758293231d02f063555731f63331f95d6ba       1470  2026-12-29T17:27:58Z  AuditOrderedPairs.lean
+8e4232ddb7aaf8a5d5456b1b74094093f0246e19b5953bbe285f0deb3a10fe6c       1351  2026-12-29T18:34:10Z  CITATION.cff
+b7cc7650988833ddc7c7a6b5f68073de1b1610f457c995046ca235b3a07ed7cf        409  2026-12-29T17:27:58Z  lakefile.toml
+3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71         25  2026-12-29T16:49:00Z  lean-toolchain
+13c7453099ef848fb616f3b5680beeae2d0bd3c6433343d68243fdf236c1202c       1084  2026-12-29T18:32:20Z  LICENSE
+4a32f298eb4effc546d2e0b8a3d00a93d7b29421a2fd112a801b360b9e94a41b        260  2026-12-29T16:49:01Z  NatOpsControl.lean
+0a8b804679da419987a1857341a1999b7dbef0d56b43164df82ca52a8dd64277       8898  2026-12-29T17:27:58Z  OrderedRationalPairs/BiquadraticObstruction.lean
+a46ac7dc8d4b3f01a44d8b74f3f61a23691096998832205270710ca07b2ddd08      36751  2026-12-29T16:54:29Z  OrderedRationalPairs/Core.lean
+d9ee5a170184a00e07509bd04db658511a4dbea43c9ad93d5e0bb4e9e2df5dec      21638  2026-12-29T17:05:13Z  OrderedRationalPairs/Obstruction.lean
+6c39c6ea391de5f1870e9db7dfeca7de93c6a76cd0fe709df40948953faee225     102088  2026-12-29T17:04:08Z  OrderedRationalPairs/QPair.lean
+bf3849f105a0d42b2c6f4319d8119f62a6b220b5fdee7580318b2305cf1dcca4     130131  2026-12-29T17:31:37Z  OrderedRationalPairs/QQuad.lean
+37a9982eb8bc5594b8c057a26b88d382d41a6d105e99fb1b5c174054d10626a8      42011  2026-12-29T16:56:01Z  OrderedRationalPairs/QRat.lean
+6b78bbdd7a34f6fea2c6db08a21e0c69770e603e060215b78d94e9c14678e850       4847  2026-12-29T18:34:45Z  out/01_build.txt
+83c373799bef52904cc057e690c86c0337c2e94f64044bee8bbaa889a9d0662d        378  2026-12-29T18:35:40Z  out/02_diagnostics.txt
+c56dca29d773e0565ef2ac9ce3b20dcf0b58123aef15c2907597ffaa51960fe5        464  2026-12-29T18:38:34Z  out/03_kernel_audit.txt
+8bdb89d426dead51b73cfbe8d9a3f83747a201c9d8d875b7f851b05a508f9ddb        185  2026-12-29T18:38:39Z  out/04_kernel_control.txt
+d5ab309bc9bb60e2cabe362d3baaa1cb003b6de742ab3b743c440751bc9fea85        880  2026-12-29T18:38:41Z  out/05_lexical.txt
+06a09d0d2fced552e5574e91a40cfd3f68a0f2c9c6a97a842200562447c0d673       1152  2026-12-29T18:42:41Z  out/06_natops.txt
+ea1ec3dc9588b973d49e73fc8cbd8b830f60b7eb1069b1b3b200dc85b3365127      14732  2026-12-29T18:43:27Z  README.md
+c3ee30e4dca5e9f85fd1a382b563404419ccc5f51ebb37e44f3e201c83858863      13370  2026-12-29T18:32:53Z  TECHNICAL_NOTE.md
+fa92e7714b97dc042306a7797984f3cfbb133cb2db0f4e3f365bd229f9d48b63        988  2026-12-07T01:09:32Z  tools/hygiene_selftest_fixture.lean.txt
+d86fac7d6d9a3cc737d4b481d031821a549c6fa2103be7333e42942f1de6eba5       6310  2026-12-07T01:09:32Z  tools/zero_axiom_hygiene.py
+aac29cfbd3e424b9d3123dac2051cd0151d4158d64fc842404b6d55ac6c136bb       5800  2026-12-07T01:09:32Z  tools/zero_axiom_natops.py
+16242242c1d83e241ced07b051178b05e1f4e371409793bbbc898d9a745fdcbb       9689  2026-12-29T18:43:12Z  VERIFICATION_RECORD.txt
+40a75317ad2bf5c0037318ab1ee44840ff223d80b4f272b918dcef75d26a47ba       7230  2026-12-29T18:33:35Z  verify_all.ps1
+5ae3fbf8ae8270142aeb8e73d35d1b012757b3acf6f86f5a7e5cdfd1a7d2de69       5587  2026-12-29T18:33:18Z  verify_all.sh
