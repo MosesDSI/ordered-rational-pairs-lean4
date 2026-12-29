@@ -81,6 +81,18 @@ cd ordered-rational-pairs-lean4
 | **5. Lexical Hygiene** | [`tools/zero_axiom_hygiene.py`](tools/zero_axiom_hygiene.py) `--selftest` + scan | Selftest `14/14 PASS`; all 6 modules `FORBIDDEN=0 MACRO=0 REVIEW=0` ([`out/05_lexical.txt`](out/05_lexical.txt)) |
 | **6. Kernel `NatOps`** | [`tools/zero_axiom_natops.py`](tools/zero_axiom_natops.py) on [`NatOpsControl.lean`](NatOpsControl.lean) + 6 modules (no `--allow`) | Positive control flags `HSub.hSub` (`exit 1`); all 6 modules **`978` scanned, `0` unallowed** ([`out/06_natops.txt`](out/06_natops.txt)) |
 
+### Verification Scope, Trusted Computing Base (TCB) & Audit Hardening Notice
+
+This Stage 1 release (`v2.0.1-biquadratic-zero-axiom`, Zenodo DOI [`10.5281/zenodo.25766605`](https://doi.org/10.5281/zenodo.25766605)) is intentionally **kept frozen** so all `11` immutable source/audit SHA-256 hashes in [`MANIFEST_SHA256.txt`](MANIFEST_SHA256.txt) remain permanently reproducible. For full transparency to formal-methods reviewers, we note two scope boundaries on this release and four verification upgrades built into our subsequent Stage 2 universal $k$-generator tower (`VerifyMultiquadraticTower`):
+
+- **Trusted Computing Base (TCB):** Reporting `0` axioms (`[]`) means zero external axioms (`propext`, `Classical.choice`, `Quot.sound`, `sorryAx`) beyond Lean 4's core dependent type theory (Calculus of Inductive Constructions) and the Lean 4 `v4.33.1` kernel implementation.
+- **Setoid representation note:** Because `Quot.sound` is excluded, `QRat`, `QPair`, and `QQuad` are unreduced setoid representations equipped with explicit congruence relations (`eq`). Our obstruction theorems (`incommensurability_blocks_retraction`, `no_order_retraction_4D_to_2D_*`, `_to_1D`) quantify over *all* raw Lean functions `r : X → Q` with weak monotonicity (`lt → le`), which is strictly stronger than blocking only well-defined quotient maps or strictly monotone maps. Conversely, our countability witnesses (`encodeQPair_injective`, `encodeQQuad_injective`) constructively inject the set of **raw representations** into `ℕ` (and `QRat`), which implies countability of equivalence classes without assuming `Quot.sound`.
+- **Four audit upgrades added in Stage 2 (`VerifyMultiquadraticTower`) and all future builds:**
+  1. **`STATEMENT_AUDIT.md`:** Verbatim Lean 4 signatures of every core definition, headline theorem, and negative control paired with exact mathematical translations and explicit TCB/setoid disclosures.
+  2. **Stock-Lean `RefereeCheck.lean` (zero custom tools):** Standalone `import` + `#check` + `#print axioms` on every headline theorem so any mathematician can check types and axiom closure using nothing but stock Lean 4.
+  3. **External kernel replay (`lean4checker`):** Independent `.olean` typechecker verification in CI (subject to matching `v4.33.1` release support, documented explicitly).
+  4. **Transitive `Init` & `NatOps` closure + module-header audit (`AuditClosure.lean`):** Prints `env.header.moduleNames` and recursively audits the full transitive dependency graph (including `Init`) for any `Nat.sub`/`Nat.div`/`Nat.mod`/`Nat.pred` references.
+
 ---
 
 ## 4. Repository Layout
