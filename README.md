@@ -87,7 +87,7 @@ This Stage 1 release (`v2.0.1-biquadratic-zero-axiom`, Zenodo DOI [`10.5281/zeno
 
 - **Trusted Computing Base (TCB):** Reporting `0` axioms (`[]`) means zero external axioms (`propext`, `Classical.choice`, `Quot.sound`, `sorryAx`) beyond Lean 4's core dependent type theory (Calculus of Inductive Constructions) and the Lean 4 `v4.33.1` kernel implementation.
 - **Setoid representation note:** Because `Quot.sound` is excluded, `QRat`, `QPair`, and `QQuad` are unreduced setoid representations equipped with explicit congruence relations (`eq`). Our obstruction theorems (`incommensurability_blocks_retraction`, `no_order_retraction_4D_to_2D_*`, `_to_1D`) quantify over *all* raw Lean functions `r : X → Q` with weak monotonicity (`lt → le`), which is strictly stronger than blocking only well-defined quotient maps or strictly monotone maps. Conversely, our countability witnesses (`encodeQPair_injective`, `encodeQQuad_injective`) constructively inject the set of **raw representations** into `ℕ` (and `QRat`), which implies countability of equivalence classes without assuming `Quot.sound`.
-- **Four audit upgrades added in Stage 2 (`VerifyMultiquadraticTower`) and all future builds:**
+- **Four audit upgrades implemented in Volume 2 ([`MosesDSI/multiquadratic-tower-lean4`](https://github.com/MosesDSI/multiquadratic-tower-lean4)) and all future builds:**
   1. **`STATEMENT_AUDIT.md`:** Verbatim Lean 4 signatures of every core definition, headline theorem, and negative control paired with exact mathematical translations and explicit TCB/setoid disclosures.
   2. **Stock-Lean `RefereeCheck.lean` (zero custom tools):** Standalone `import` + `#check` + `#print axioms` on every headline theorem so any mathematician can check types and axiom closure using nothing but stock Lean 4.
   3. **External kernel replay (`lean4checker`):** Independent `.olean` typechecker verification in CI (subject to matching `v4.33.1` release support, documented explicitly).
@@ -130,6 +130,8 @@ This Stage 1 release (`v2.0.1-biquadratic-zero-axiom`, Zenodo DOI [`10.5281/zeno
 - **Role of AI assistance:** AI coding assistants (Claude on the earlier `OrderObstruction.lean` baseline; Gemini Antigravity on this zero-axiom `VerifyOrderedRationalPairs` build) were used to draft, refactor, and test Lean 4 proof terms and verification scripts under the author's direction.
 - **Ground truth:** No claim relies on trust in an AI or in prose. Every one of the `978` constants is checked directly by the Lean 4 `v4.33.1` kernel with empty axiom footprint (`[]`), verified alongside three positive controls (`AuditControl.lean`, `zero_axiom_hygiene.py --selftest`, `NatOpsControl.lean`) and reproducible from scratch via `./verify_all.sh` or `.\verify_all.ps1`.
 
-## Related Repository & License
-- Broader project repository: [`MosesDSI/primitive-reflexivity-lean4`](https://github.com/MosesDSI/primitive-reflexivity-lean4)
+## Related Repositories (3-Volume Series) & License
+- **Volume 0 (Umbrella Monograph, Lean 4 + Mathlib):** [`MosesDSI/primitive-reflexivity-lean4`](https://github.com/MosesDSI/primitive-reflexivity-lean4)
+- **Volume 1 (Concrete 2D/4D Zero-Axiom Baseline — *this repo*):** `MosesDSI/ordered-rational-pairs-lean4` (DOI [`10.5281/zenodo.25766605`](https://doi.org/10.5281/zenodo.25766605))
+- **Volume 2 (Universal $k$-Generator Tower & 8-Gate Hardened Audit):** [`MosesDSI/multiquadratic-tower-lean4`](https://github.com/MosesDSI/multiquadratic-tower-lean4)
 - License: [MIT](LICENSE)
