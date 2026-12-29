@@ -130,8 +130,9 @@ This Stage 1 release (`v2.0.1-biquadratic-zero-axiom`, Zenodo DOI [`10.5281/zeno
 - **Role of AI assistance:** AI coding assistants (Claude on the earlier `OrderObstruction.lean` baseline; Gemini Antigravity on this zero-axiom `VerifyOrderedRationalPairs` build) were used to draft, refactor, and test Lean 4 proof terms and verification scripts under the author's direction.
 - **Ground truth:** No claim relies on trust in an AI or in prose. Every one of the `978` constants is checked directly by the Lean 4 `v4.33.1` kernel with empty axiom footprint (`[]`), verified alongside three positive controls (`AuditControl.lean`, `zero_axiom_hygiene.py --selftest`, `NatOpsControl.lean`) and reproducible from scratch via `./verify_all.sh` or `.\verify_all.ps1`.
 
-## Related Repositories (3-Volume Series) & License
+## Related Repositories (4-Volume Series) & License
 - **Volume 0 (Umbrella Monograph, Lean 4 + Mathlib):** [`MosesDSI/primitive-reflexivity-lean4`](https://github.com/MosesDSI/primitive-reflexivity-lean4)
 - **Volume 1 (Concrete 2D/4D Zero-Axiom Baseline — *this repo*):** `MosesDSI/ordered-rational-pairs-lean4` (DOI [`10.5281/zenodo.25766605`](https://doi.org/10.5281/zenodo.25766605))
 - **Volume 2 (Universal $k$-Generator Tower & 8-Gate Hardened Audit):** [`MosesDSI/multiquadratic-tower-lean4`](https://github.com/MosesDSI/multiquadratic-tower-lean4) (DOI [`10.5281/zenodo.25770167`](https://doi.org/10.5281/zenodo.25770167))
+- **Volume 3 (Continuum Obstructions vs. Discrete Resolution — `LPO`/`LLPO`/`WLPO` vs. Measurement Gap & Norm-1 Pell Contraction):** [`MosesDSI/continuum-obstruction-lean4`](https://github.com/MosesDSI/continuum-obstruction-lean4)
 - License: [MIT](LICENSE)
