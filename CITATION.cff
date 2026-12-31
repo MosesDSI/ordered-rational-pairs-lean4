@@ -6,6 +6,7 @@ authors:
   - family-names: "Pearson"
     given-names: "Jonathon"
     alias: "MosesDSI"
+  - name: "Google Gemini (via Antigravity)"
 repository-code: "https://github.com/MosesDSI/ordered-rational-pairs-lean4"
 doi: "10.5281/zenodo.25766605"
 identifiers:

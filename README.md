@@ -124,10 +124,10 @@ This Stage 1 release (`v2.0.1-biquadratic-zero-axiom`, Zenodo DOI [`10.5281/zeno
 └── .github/workflows/verify.yml               # Independent Ubuntu CI running ./verify_all.sh
 ```
 
-## 5. Authorship, Verification & AI-Assistance Statement
+## 5. Authorship, Contributors & Verification Statement
 
-- **Mathematical design & verification standard:** Conceived and directed by Jonathon Pearson (`MosesDSI`)—including the discrete-first ordered-pair formulation without $\mathbb{R}$ or `Quot`, the countable-vs-order retraction obstruction framing, the `(30, 33)` biquadratic `N4` target, and the 6-gate zero-axiom / zero-`NatOps` clean-room audit standard.
-- **Role of AI assistance:** AI coding assistants (Claude on the earlier `OrderObstruction.lean` baseline; Gemini Antigravity on this zero-axiom `VerifyOrderedRationalPairs` build) were used to draft, refactor, and test Lean 4 proof terms and verification scripts under the author's direction.
+- **Author & Principal Investigator:** **Jonathon Pearson (`MosesDSI`)** — conceived and directed the discrete-first ordered-pair formulation without $\mathbb{R}$ or `Quot`, the countable-vs-order retraction obstruction framing, the `(30, 33)` biquadratic `N4` target, and the 6-gate zero-axiom / zero-`NatOps` clean-room audit standard.
+- **Formalization Contributor:** **Google Gemini (via Antigravity)** — Lean 4 (`v4.33.1`) proof engineering across all 6 modules, negative controls, and clean-room audit automation (building on the earlier `OrderObstruction.lean` baseline in Volume 0, which included contributions from Google Gemini and Claude). See [`ACKNOWLEDGMENTS.md`](ACKNOWLEDGMENTS.md).
 - **Ground truth:** No claim relies on trust in an AI or in prose. Every one of the `978` constants is checked directly by the Lean 4 `v4.33.1` kernel with empty axiom footprint (`[]`), verified alongside three positive controls (`AuditControl.lean`, `zero_axiom_hygiene.py --selftest`, `NatOpsControl.lean`) and reproducible from scratch via `./verify_all.sh` or `.\verify_all.ps1`.
 
 ## Related Repositories (4-Volume Series) & License
